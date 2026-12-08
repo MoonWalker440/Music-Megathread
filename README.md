@@ -1030,6 +1030,8 @@ that would never normally get surfaced with their algorithms
 
 - [Tracklist](https://tracklist.it/) - The place to share and discover new music daily 🎧.    
 
+- [zig~zag](https://www.zig-zag.fm/) - Discover music by navigating a map of over 3 million Discogs releases, laid out by similarity and coloured by style. Weekly personalised playlists and real-time listening parties with friends. Free account required.
+
 ### ▷ Metadata Editor / File Renaming / Tagging And More
 
 - 🌟 [Metatogger](https://www.luminescence-software.org/en/metatogger.html) - Metatogger is the new generation of tag editor allowing you to rename, tag and easily sort your audio files
