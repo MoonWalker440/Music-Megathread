@@ -1102,6 +1102,8 @@ that would never normally get surfaced with their algorithms
 
 - [Chronograph](https://github.com/Dzheremi2/Chronograph) - Sync lyrics of your loved songs.
 
+- [LyricsGenerator.io](https://lyricsgenerator.io/) - Browser-based song lyrics and vocal demo generator with structured section drafting, audio controls, and 10 free generations to start.
+
 ### ▷ Music Production
 
 - [FL Studio Mobile](https://play.google.com/store/apps/details?id=com.imageline.FLM) / [Bandlab](https://play.google.com/store/apps/details?id=com.bandlab.bandlab) / [LMMS]() / [Rap Fame](https://play.google.com/store/apps/details?id=com.komspek.battleme) / [Moises](https://play.google.com/store/apps/details?id=ai.moises) / [Groovepad](https://play.google.com/store/apps/details?id=com.easybrain.make.music) / [Edjing Mix](https://play.google.com/store/apps/details?id=com.edjing.edjingdjturntable) / [Ableton Live Suite](https://www.ableton.com/en/) / [Bitwig](https://www.bitwig.com/) / [LMMS](https://lmms.io/lsp/) 
