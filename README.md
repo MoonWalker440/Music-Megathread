@@ -609,6 +609,8 @@ Note - It's still in Alpha stage
 
 - [Element](https://kushview.net/element/) - Powerful Audio Editor
 
+- [TuneFern](https://tunefern.com/) - Free browser tool to change the pitch and speed of audio files, with MP3 and WAV export and no upload
+
 ### ▷ Audiobooks
 
 - [Audiobooksnow](https://audiobooksnow.com/) – A large collection of audiobooks, with over 95% of them available DRM-free
