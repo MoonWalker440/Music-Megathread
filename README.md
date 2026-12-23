@@ -623,6 +623,8 @@ Note - It's still in Alpha stage
 
 - [TuneFern](https://tunefern.com/) - Free browser tool to change the pitch and speed of audio files, with MP3 and WAV export and no upload
 
+- [Tweenslop Maker Studio](https://tweenslopmaker.com/studio) - Free browser 16-step drum sequencer, Voice Remix, and royalty-free WAV loop library with no login or upload
+
 ### ▷ Audiobooks
 
 - [Audiobooksnow](https://audiobooksnow.com/) – A large collection of audiobooks, with over 95% of them available DRM-free
