@@ -359,6 +359,10 @@ Note - It's still in Alpha stage
 
 - [VEXON MUSIC](https://github.com/saha-likhon/VEXON-MUSIC) - Free offline music player for Android with playlists, an equalizer, lyrics, bookmarks and A-B loop. No ads or account needed. [Website](https://vexonmusic.asf.run/)
 
+### ▷ Android Downloader Apps
+
+- [Nabbo](https://github.com/saha-likhon/Nabbo) - Free video and audio downloader for Android that works with 1000+ websites and supports playlists. No ads or account needed. [Website](https://getnabbo.asf.run/)
+
 ## ➤ IOS Apps 
 
 ### ▷ IOS Streaming Apps
@@ -827,8 +831,6 @@ that would never normally get surfaced with their algorithms
 - [Beatport Downloader](https://github.com/unspok3n/beatportdl) - Beatport downloader (FLAC, AAC)
 
 - [Creamplayer](https://github.com/Beadd/Creamplayer) - A music downloader with metadata.
-
-- [Nabbo](https://github.com/saha-likhon/Nabbo) - Free video and audio downloader for Android that works with 1000+ websites and supports playlists. No ads or account needed. [Website](https://getnabbo.asf.run/)
 
 ### ▷ Song Identification
 
