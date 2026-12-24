@@ -1,3 +1,4 @@
+
 [![GitHub Logo](https://graph.org//file/4b047bb92c4dbf0db14d4.png)](https://github.com/MoonWalker440/Music-Megathread)
 
 
@@ -356,6 +357,8 @@ Note - It's still in Alpha stage
 - [Music You by DanielSevillano](https://github.com/DanielSevillano/music-you) - Another offline music player.
 
 - [LOS Player](https://github.com/RRechz/LOS-Player) - Native music media player ported from LineageOS 22 for other Android devices.
+
+- [VEXON MUSIC](https://github.com/saha-likhon/VEXON-MUSIC) - Free offline music player for Android with playlists, an equalizer, lyrics, bookmarks and A-B loop. No ads or account needed. [Website](https://vexonmusic.asf.run/)
 
 ## ➤ IOS Apps 
 
@@ -825,6 +828,8 @@ that would never normally get surfaced with their algorithms
 - [Beatport Downloader](https://github.com/unspok3n/beatportdl) - Beatport downloader (FLAC, AAC)
 
 - [Creamplayer](https://github.com/Beadd/Creamplayer) - A music downloader with metadata.
+
+- [Nabbo](https://github.com/saha-likhon/Nabbo) - Free video and audio downloader for Android that works with 1000+ websites and supports playlists. No ads or account needed. [Website](https://getnabbo.asf.run/)
 
 ### ▷ Song Identification
 
