@@ -1161,6 +1161,8 @@ that would never normally get surfaced with their algorithms
 
 - [Reaper](https://www.reaper.fm/) - Complete digital audio production application for computers, offering a full multitrack audio and MIDI recording.
 
+- [FastMP3toMIDI](https://fastmp3tomidi.com/) - Browser-local MP3/WAV to MIDI converter with interactive piano roll, Original vs MIDI A/B comparison, ghost-note cleanup, and DAW presets (zero upload, no signup).
+
 ### ➤ Audio Synthesizer 
 
 - [SliderSynth](https://github.com/marcopar/SliderSynth) - Touch and play audio synth for Android.
