@@ -1163,6 +1163,8 @@ that would never normally get surfaced with their algorithms
 
 - [FastMP3toMIDI](https://fastmp3tomidi.com/) - Browser-local MP3/WAV to MIDI converter with interactive piano roll, Original vs MIDI A/B comparison, ghost-note cleanup, and DAW presets (zero upload, no signup).
 
+- [Chroma Audio](https://haidood.github.io/chroma-release/free-vst-plugins/) - 25 native Windows VST3/VST2 plugins and 12 Universal macOS AUv2/VST3 builds (5 permanently free, $5 Indie Mix Pack, $15 Complete Suite, zero iLok), plus free local browser tools [Mix Doctor](https://haidood.github.io/chroma-release/tools/mix-doctor/) and [Sub Fixer](https://haidood.github.io/chroma-release/tools/sub-fixer/).
+
 ### ➤ Audio Synthesizer 
 
 - [SliderSynth](https://github.com/marcopar/SliderSynth) - Touch and play audio synth for Android.
