@@ -603,6 +603,8 @@ Note - It's still in Alpha stage
 
 - [The Audio Stuff Tools](https://theaudiostuff.com/tools/) - Free browser audio toolkit: tone generator, speaker & headphone test, ABX blind test, hi-res spectrum checker, online EQ and audio calculators
 
+- [MicDrop](https://github.com/maskarauder/MicDrop) - Share Windows 11 audio over Wi-Fi with up to four phones. Each listener uses their own headphones and volume. Free Windows app and Android developer APK. App Store and Google Play downloads are one-time purchases.
+
 
 
 ### ▷ Audio Editing
