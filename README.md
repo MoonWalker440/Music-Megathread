@@ -124,6 +124,8 @@
 
 - 🌟 [Ytmdesktop2](https://github.com/Venipa/ytmdesktop2) - Unofficial Youtube Music Desktop App, with LastFM support.
 
+- [Zenith Player](https://github.com/tonieninja/zenith-player) - Open source YouTube Music player for Windows, Linux and macOS with synced lyrics, karaoke, a 15-band equalizer and downloads. Works without an account.
+
 - 🌟 [TidaLuna](https://github.com/Inrixia/TidaLuna) - Luna is a client mod for the TIDAL Client & successor to [Neptune](https://github.com/uwu/neptune).
 
 - 🌟 [Saturn PC](https://github.com/SaturnMusic/PC) - Alternative Deezer client 
